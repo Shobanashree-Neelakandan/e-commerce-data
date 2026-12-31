@@ -1,0 +1,1317 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic Linen Shirt",
+      "slug": "classic-linen-shirt",
+      "category": "men",
+      "price": 2499,
+      "originalPrice": 3299,
+      "discount": 24,
+      "image": "/images/men-1.jpg",
+      "description": "A timeless linen shirt designed for effortless everyday elegance.",
+      "material": "100% Premium Linen",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Butter Yellow",
+        "Cream",
+        "Olive"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash cold. Do not bleach.",
+      "rating": 4.8,
+      "reviews": 124,
+      "stock": 18,
+      "sku": "ELV-MEN-001",
+      "isNew": true,
+      "features": [
+        "Breathable fabric",
+        "Button-down collar",
+        "Lightweight design"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Essential Cotton T-Shirt",
+      "slug": "essential-cotton-tshirt",
+      "category": "men",
+      "price": 1499,
+      "originalPrice": 1999,
+      "discount": 25,
+      "image": "/images/men-2.jpg",
+      "description": "A soft cotton essential with a clean and minimal silhouette.",
+      "material": "100% Cotton",
+      "fit": "Regular Fit",
+      "colors": [
+        "Cream",
+        "Forest Green",
+        "Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash inside out.",
+      "rating": 4.6,
+      "reviews": 89,
+      "stock": 25,
+      "sku": "ELV-MEN-002",
+      "isNew": true,
+      "features": [
+        "Soft-touch fabric",
+        "Crew neckline",
+        "Everyday comfort"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Modern Chino Trousers",
+      "slug": "modern-chino-trousers",
+      "category": "men",
+      "price": 2799,
+      "originalPrice": 3499,
+      "discount": 20,
+      "image": "/images/men-3.jpg",
+      "description": "Versatile chinos that bring a refined touch to casual dressing.",
+      "material": "Cotton Twill",
+      "fit": "Slim Fit",
+      "colors": [
+        "Beige",
+        "Olive",
+        "Navy"
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "care": "Gentle machine wash.",
+      "rating": 4.7,
+      "reviews": 76,
+      "stock": 14,
+      "sku": "ELV-MEN-003",
+      "isNew": false,
+      "features": [
+        "Stretch comfort",
+        "Side pockets",
+        "Clean finish"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Premium Polo T-Shirt",
+      "slug": "premium-polo-tshirt",
+      "category": "men",
+      "price": 1899,
+      "originalPrice": 2399,
+      "discount": 21,
+      "image": "/images/men-4.jpg",
+      "description": "A polished polo shirt for smart casual occasions.",
+      "material": "Cotton Pique",
+      "fit": "Regular Fit",
+      "colors": [
+        "Olive",
+        "Cream",
+        "Forest Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash cold.",
+      "rating": 4.5,
+      "reviews": 65,
+      "stock": 20,
+      "sku": "ELV-MEN-004",
+      "isNew": true,
+      "features": [
+        "Classic collar",
+        "Two-button placket",
+        "Breathable texture"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Relaxed Fit Denim",
+      "slug": "relaxed-fit-denim",
+      "category": "men",
+      "price": 2999,
+      "originalPrice": 3999,
+      "discount": 25,
+      "image": "/images/men-5.jpg",
+      "description": "Everyday denim with a relaxed fit and timeless appeal.",
+      "material": "Denim Cotton",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Light Blue",
+        "Dark Blue"
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "care": "Wash separately in cold water.",
+      "rating": 4.7,
+      "reviews": 112,
+      "stock": 16,
+      "sku": "ELV-MEN-005",
+      "isNew": false,
+      "features": [
+        "Durable denim",
+        "Five-pocket design",
+        "Comfortable fit"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Oxford Casual Shirt",
+      "slug": "oxford-casual-shirt",
+      "category": "men",
+      "price": 2299,
+      "originalPrice": 2899,
+      "discount": 21,
+      "image": "/images/men-6.jpg",
+      "description": "A versatile Oxford shirt for workdays and weekends.",
+      "material": "Oxford Cotton",
+      "fit": "Regular Fit",
+      "colors": [
+        "White",
+        "Sky Blue",
+        "Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash. Warm iron if needed.",
+      "rating": 4.6,
+      "reviews": 93,
+      "stock": 12,
+      "sku": "ELV-MEN-006",
+      "isNew": true,
+      "features": [
+        "Button-down collar",
+        "Chest pocket",
+        "Soft cotton"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Everyday Linen Shorts",
+      "slug": "everyday-linen-shorts",
+      "category": "men",
+      "price": 1799,
+      "originalPrice": 2299,
+      "discount": 22,
+      "image": "/images/men-7.jpg",
+      "description": "Lightweight shorts made for relaxed summer styling.",
+      "material": "Linen Cotton Blend",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Cream",
+        "Olive",
+        "Beige"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Gentle wash with similar colors.",
+      "rating": 4.4,
+      "reviews": 48,
+      "stock": 22,
+      "sku": "ELV-MEN-007",
+      "isNew": false,
+      "features": [
+        "Elastic waistband",
+        "Drawstring closure",
+        "Side pockets"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Minimalist Overshirt",
+      "slug": "minimalist-overshirt",
+      "category": "men",
+      "price": 3199,
+      "originalPrice": 3999,
+      "discount": 20,
+      "image": "/images/men-8.jpg",
+      "description": "A versatile layering piece with a modern minimalist look.",
+      "material": "Cotton Twill",
+      "fit": "Oversized Fit",
+      "colors": [
+        "Olive",
+        "Sand",
+        "Charcoal"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash cold.",
+      "rating": 4.8,
+      "reviews": 57,
+      "stock": 9,
+      "sku": "ELV-MEN-008",
+      "isNew": true,
+      "features": [
+        "Layer-friendly design",
+        "Front buttons",
+        "Utility pockets"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Crewneck Sweatshirt",
+      "slug": "crewneck-sweatshirt",
+      "category": "men",
+      "price": 2699,
+      "originalPrice": 3299,
+      "discount": 18,
+      "image": "/images/men-9.jpg",
+      "description": "A comfortable sweatshirt with a clean everyday silhouette.",
+      "material": "Cotton Fleece",
+      "fit": "Regular Fit",
+      "colors": [
+        "Cream",
+        "Forest Green",
+        "Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Wash inside out in cold water.",
+      "rating": 4.5,
+      "reviews": 71,
+      "stock": 17,
+      "sku": "ELV-MEN-009",
+      "isNew": false,
+      "features": [
+        "Soft fleece interior",
+        "Ribbed cuffs",
+        "Classic neckline"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Tailored Formal Trousers",
+      "slug": "tailored-formal-trousers",
+      "category": "men",
+      "price": 3499,
+      "originalPrice": 4299,
+      "discount": 19,
+      "image": "/images/men-10.jpg",
+      "description": "Tailored trousers that bring understated sophistication to formal looks.",
+      "material": "Polyester Viscose Blend",
+      "fit": "Slim Fit",
+      "colors": [
+        "Black",
+        "Beige",
+        "Navy"
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "care": "Dry clean recommended.",
+      "rating": 4.7,
+      "reviews": 83,
+      "stock": 11,
+      "sku": "ELV-MEN-010",
+      "isNew": true,
+      "features": [
+        "Flat-front design",
+        "Belt loops",
+        "Clean tailored finish"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Elegant Summer Dress",
+      "slug": "elegant-summer-dress",
+      "category": "women",
+      "price": 3299,
+      "originalPrice": 4299,
+      "discount": 23,
+      "image": "/images/women-1.webp",
+      "description": "A graceful summer dress with a flowing silhouette and elegant finish.",
+      "material": "Cotton Rayon",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Butter Yellow",
+        "Cream",
+        "Olive"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Gentle hand wash.",
+      "rating": 4.9,
+      "reviews": 138,
+      "stock": 15,
+      "sku": "ELV-WOM-001",
+      "isNew": true,
+      "features": [
+        "Flowing silhouette",
+        "Lightweight fabric",
+        "Elegant neckline"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Classic Linen Blouse",
+      "slug": "classic-linen-blouse",
+      "category": "women",
+      "price": 2199,
+      "originalPrice": 2799,
+      "discount": 21,
+      "image": "/images/women-2.jpg",
+      "description": "A versatile linen blouse designed for effortless everyday styling.",
+      "material": "Premium Linen",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Cream",
+        "Butter Yellow",
+        "White"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Hand wash in cold water.",
+      "rating": 4.7,
+      "reviews": 92,
+      "stock": 19,
+      "sku": "ELV-WOM-002",
+      "isNew": true,
+      "features": [
+        "Breathable fabric",
+        "Button-front design",
+        "Minimal detailing"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Wide Leg Trousers",
+      "slug": "wide-leg-trousers",
+      "category": "women",
+      "price": 2899,
+      "originalPrice": 3599,
+      "discount": 19,
+      "image": "/images/women-3.jpg",
+      "description": "Elegant wide-leg trousers that combine comfort with modern tailoring.",
+      "material": "Viscose Blend",
+      "fit": "Wide Leg",
+      "colors": [
+        "Beige",
+        "Black",
+        "Olive"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Gentle machine wash.",
+      "rating": 4.6,
+      "reviews": 77,
+      "stock": 13,
+      "sku": "ELV-WOM-003",
+      "isNew": false,
+      "features": [
+        "High-waist design",
+        "Flowy fabric",
+        "Side pockets"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Ribbed Knit Top",
+      "slug": "ribbed-knit-top",
+      "category": "women",
+      "price": 1599,
+      "originalPrice": 1999,
+      "discount": 20,
+      "image": "/images/women-4.jpg",
+      "description": "A minimal ribbed top that pairs beautifully with everyday outfits.",
+      "material": "Cotton Knit",
+      "fit": "Slim Fit",
+      "colors": [
+        "Cream",
+        "Olive",
+        "Black"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Hand wash recommended.",
+      "rating": 4.5,
+      "reviews": 61,
+      "stock": 24,
+      "sku": "ELV-WOM-004",
+      "isNew": true,
+      "features": [
+        "Ribbed texture",
+        "Soft stretch fabric",
+        "Minimal design"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Pleated Midi Skirt",
+      "slug": "pleated-midi-skirt",
+      "category": "women",
+      "price": 2499,
+      "originalPrice": 3199,
+      "discount": 22,
+      "image": "/images/women-5.jpg",
+      "description": "A beautifully pleated midi skirt with an elegant flowing movement.",
+      "material": "Polyester Crepe",
+      "fit": "Regular Fit",
+      "colors": [
+        "Butter Yellow",
+        "Cream",
+        "Forest Green"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Gentle wash. Hang to dry.",
+      "rating": 4.8,
+      "reviews": 105,
+      "stock": 10,
+      "sku": "ELV-WOM-005",
+      "isNew": false,
+      "features": [
+        "Pleated detailing",
+        "Midi length",
+        "Comfortable waistband"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Soft Cotton Co-ord Set",
+      "slug": "soft-cotton-coord-set",
+      "category": "women",
+      "price": 3799,
+      "originalPrice": 4699,
+      "discount": 19,
+      "image": "/images/women-6.jpg",
+      "description": "A coordinated top and trouser set for effortless modern dressing.",
+      "material": "Cotton Blend",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Cream",
+        "Olive",
+        "Sand"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Machine wash cold.",
+      "rating": 4.9,
+      "reviews": 116,
+      "stock": 8,
+      "sku": "ELV-WOM-006",
+      "isNew": true,
+      "features": [
+        "Matching two-piece set",
+        "Soft-touch fabric",
+        "Easy styling"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Floral Wrap Dress",
+      "slug": "floral-wrap-dress",
+      "category": "women",
+      "price": 3499,
+      "originalPrice": 4299,
+      "discount": 19,
+      "image": "/images/women-7.jpg",
+      "description": "A feminine wrap dress with a delicate floral pattern.",
+      "material": "Viscose",
+      "fit": "Wrap Fit",
+      "colors": [
+        "Cream Floral",
+        "Olive Floral"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Hand wash separately.",
+      "rating": 4.6,
+      "reviews": 69,
+      "stock": 14,
+      "sku": "ELV-WOM-007",
+      "isNew": false,
+      "features": [
+        "Wrap silhouette",
+        "Adjustable waist tie",
+        "Flowing skirt"
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Tailored Blazer",
+      "slug": "tailored-blazer",
+      "category": "women",
+      "price": 4299,
+      "originalPrice": 5299,
+      "discount": 19,
+      "image": "/images/women-8.jpg",
+      "description": "A refined blazer that adds structure to smart and casual outfits.",
+      "material": "Polyester Viscose Blend",
+      "fit": "Regular Fit",
+      "colors": [
+        "Cream",
+        "Olive",
+        "Black"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Dry clean recommended.",
+      "rating": 4.8,
+      "reviews": 84,
+      "stock": 7,
+      "sku": "ELV-WOM-008",
+      "isNew": true,
+      "features": [
+        "Structured shoulders",
+        "Front button closure",
+        "Lapel collar"
+      ]
+    },
+    {
+      "id": "19",
+      "name": "Everyday Denim Jeans",
+      "slug": "everyday-denim-jeans",
+      "category": "women",
+      "price": 2799,
+      "originalPrice": 3499,
+      "discount": 20,
+      "image": "/images/women-9.jpg",
+      "description": "Classic denim jeans with a flattering and comfortable silhouette.",
+      "material": "Cotton Denim",
+      "fit": "Straight Fit",
+      "colors": [
+        "Light Blue",
+        "Dark Blue"
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "care": "Wash inside out in cold water.",
+      "rating": 4.7,
+      "reviews": 97,
+      "stock": 21,
+      "sku": "ELV-WOM-009",
+      "isNew": false,
+      "features": [
+        "Straight-leg design",
+        "Five-pocket styling",
+        "Durable denim"
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Satin Evening Top",
+      "slug": "satin-evening-top",
+      "category": "women",
+      "price": 2399,
+      "originalPrice": 2999,
+      "discount": 20,
+      "image": "/images/women-10.jpg",
+      "description": "A refined satin top made for elegant evening styling.",
+      "material": "Satin Polyester",
+      "fit": "Regular Fit",
+      "colors": [
+        "Champagne",
+        "Olive",
+        "Black"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Hand wash gently.",
+      "rating": 4.5,
+      "reviews": 54,
+      "stock": 12,
+      "sku": "ELV-WOM-010",
+      "isNew": true,
+      "features": [
+        "Soft satin finish",
+        "Elegant neckline",
+        "Lightweight feel"
+      ]
+    },
+    {
+      "id": "21",
+      "name": "Minimal Gold Earrings",
+      "slug": "minimal-gold-earrings",
+      "category": "accessories",
+      "price": 999,
+      "originalPrice": 1299,
+      "discount": 23,
+      "image": "/images/accs-1.jpg",
+      "description": "Delicate gold-tone earrings that add a subtle finishing touch.",
+      "material": "Gold-plated Stainless Steel",
+      "fit": "One Size",
+      "colors": [
+        "Gold"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Keep away from water and perfume.",
+      "rating": 4.8,
+      "reviews": 143,
+      "stock": 30,
+      "sku": "ELV-ACC-001",
+      "isNew": true,
+      "features": [
+        "Minimal design",
+        "Lightweight",
+        "Everyday wear"
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Structured Everyday Handbag",
+      "slug": "structured-everyday-handbag",
+      "category": "accessories",
+      "price": 3999,
+      "originalPrice": 4999,
+      "discount": 20,
+      "image": "/images/accs-2.jpg",
+      "description": "A structured handbag with a timeless silhouette and practical space.",
+      "material": "Premium Vegan Leather",
+      "fit": "One Size",
+      "colors": [
+        "Butter Yellow",
+        "Cream",
+        "Olive"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Wipe clean with a soft dry cloth.",
+      "rating": 4.9,
+      "reviews": 108,
+      "stock": 9,
+      "sku": "ELV-ACC-002",
+      "isNew": true,
+      "features": [
+        "Top handle",
+        "Zip closure",
+        "Spacious interior"
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Classic Leather Belt",
+      "slug": "classic-leather-belt",
+      "category": "accessories",
+      "price": 1499,
+      "originalPrice": 1899,
+      "discount": 21,
+      "image": "/images/accs-3.jpg",
+      "description": "A classic belt with a refined buckle and versatile finish.",
+      "material": "Genuine Leather",
+      "fit": "Adjustable",
+      "colors": [
+        "Tan",
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Keep dry and clean with a leather cloth.",
+      "rating": 4.6,
+      "reviews": 72,
+      "stock": 16,
+      "sku": "ELV-ACC-003",
+      "isNew": false,
+      "features": [
+        "Metal buckle",
+        "Classic design",
+        "Adjustable fit"
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Modern Sunglasses",
+      "slug": "modern-sunglasses",
+      "category": "accessories",
+      "price": 1899,
+      "originalPrice": 2499,
+      "discount": 24,
+      "image": "/images/accs-4.jpg",
+      "description": "Minimal round sunglasses designed to complement everyday looks.",
+      "material": "Acetate Frame",
+      "fit": "One Size",
+      "colors": [
+        "Tortoise",
+        "Black",
+        "Olive"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Store in the protective case provided.",
+      "rating": 4.7,
+      "reviews": 91,
+      "stock": 13,
+      "sku": "ELV-ACC-004",
+      "isNew": true,
+      "features": [
+        "UV protection",
+        "Lightweight frame",
+        "Protective case included"
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Elegant Wristwatch",
+      "slug": "elegant-wristwatch",
+      "category": "accessories",
+      "price": 4999,
+      "originalPrice": 6299,
+      "discount": 21,
+      "image": "/images/accs-5.webp",
+      "description": "A sophisticated wristwatch with a clean dial and timeless styling.",
+      "material": "Stainless Steel",
+      "fit": "Adjustable Strap",
+      "colors": [
+        "Gold",
+        "Silver"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Avoid direct contact with water.",
+      "rating": 4.8,
+      "reviews": 86,
+      "stock": 6,
+      "sku": "ELV-ACC-005",
+      "isNew": false,
+      "features": [
+        "Minimal dial",
+        "Adjustable strap",
+        "Quartz movement"
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Soft Everyday Scarf",
+      "slug": "soft-everyday-scarf",
+      "category": "accessories",
+      "price": 1299,
+      "originalPrice": 1699,
+      "discount": 24,
+      "image": "/images/accs-6.jpg",
+      "description": "A lightweight scarf that adds texture and elegance to any outfit.",
+      "material": "Modal Blend",
+      "fit": "One Size",
+      "colors": [
+        "Butter Yellow",
+        "Cream",
+        "Olive"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Gentle hand wash.",
+      "rating": 4.5,
+      "reviews": 59,
+      "stock": 20,
+      "sku": "ELV-ACC-006",
+      "isNew": true,
+      "features": [
+        "Soft texture",
+        "Lightweight",
+        "Versatile styling"
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Minimal Leather Wallet",
+      "slug": "minimal-leather-wallet",
+      "category": "accessories",
+      "price": 1799,
+      "originalPrice": 2299,
+      "discount": 22,
+      "image": "/images/accs-7.avif",
+      "description": "A compact wallet designed to keep everyday essentials organized.",
+      "material": "Vegan Leather",
+      "fit": "One Size",
+      "colors": [
+        "Tan",
+        "Black",
+        "Forest Green"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Wipe clean with a soft cloth.",
+      "rating": 4.6,
+      "reviews": 67,
+      "stock": 17,
+      "sku": "ELV-ACC-007",
+      "isNew": false,
+      "features": [
+        "Card slots",
+        "Compact design",
+        "Secure closure"
+      ]
+    },
+    {
+      "id": "28",
+      "name": "Gold Layered Necklace",
+      "slug": "gold-layered-necklace",
+      "category": "accessories",
+      "price": 1599,
+      "originalPrice": 1999,
+      "discount": 20,
+      "image": "/images/accs-8.jpg",
+      "description": "A delicate layered necklace for an elegant and modern look.",
+      "material": "Gold-plated Alloy",
+      "fit": "Adjustable Length",
+      "colors": [
+        "Gold"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "Avoid water, perfume and harsh chemicals.",
+      "rating": 4.8,
+      "reviews": 121,
+      "stock": 23,
+      "sku": "ELV-ACC-008",
+      "isNew": true,
+      "features": [
+        "Layered design",
+        "Adjustable chain",
+        "Lightweight"
+      ]
+    },
+    {
+      "id": "29",
+      "name": "Versace Bracelet ",
+      "slug": "Versace Bracelet ",
+      "category": "accessories",
+      "price": 1199,
+      "originalPrice": 1599,
+      "discount": 25,
+      "image": "/images/accs-9.webp",
+      "description": "A rigid cuff bracelet featuring the signature bow and central Medusa emblem with accent crystal embellishments.",
+      "material": "Silver - Brass",
+      "fit": "One Size",
+      "colors": [
+        "Silver",
+        "Black"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "care": "",
+      "rating": 4.5,
+      "reviews": 74,
+      "stock": 28,
+      "sku": "ELV-ACC-009",
+      "isNew": false,
+      "features": [
+        "Spacious interior",
+        "Strong handles",
+        "Reusable design"
+      ]
+    },
+    {
+      "id": "30",
+      "name": "Classic Leather Sneakers",
+      "slug": "classic-leather-sneakers",
+      "category": "accessories",
+      "price": 3499,
+      "originalPrice": 4299,
+      "discount": 19,
+      "image": "/images/accs-10.webp",
+      "description": "Clean minimalist sneakers designed for versatile everyday styling.",
+      "material": "Synthetic Leather",
+      "fit": "Regular Fit",
+      "colors": [
+        "Cream",
+        "White",
+        "Olive"
+      ],
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "care": "Wipe clean with a soft damp cloth.",
+      "rating": 4.7,
+      "reviews": 99,
+      "stock": 12,
+      "sku": "ELV-ACC-010",
+      "isNew": true,
+      "features": [
+        "Minimal silhouette",
+        "Cushioned footbed",
+        "Durable outsole"
+      ]
+    }
+  ],
+  "cart": [
+    {
+      "id": "7Xzphdl-vBI",
+      "name": "Premium Polo T-Shirt",
+      "slug": "premium-polo-tshirt",
+      "category": "men",
+      "price": 1899,
+      "originalPrice": 2399,
+      "discount": 21,
+      "image": "/images/men-4.jpg",
+      "description": "A polished polo shirt for smart casual occasions.",
+      "material": "Cotton Pique",
+      "fit": "Regular Fit",
+      "colors": [
+        "Olive",
+        "Cream",
+        "Forest Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash cold.",
+      "rating": 4.5,
+      "reviews": 65,
+      "stock": 20,
+      "sku": "ELV-MEN-004",
+      "isNew": true,
+      "features": [
+        "Classic collar",
+        "Two-button placket",
+        "Breathable texture"
+      ],
+      "productid": "FMo7sBRJhDU",
+      "qty": 1
+    },
+    {
+      "id": "pjFGGro8b3M",
+      "name": "Oxford Casual Shirt",
+      "slug": "oxford-casual-shirt",
+      "category": "men",
+      "price": 2299,
+      "originalPrice": 2899,
+      "discount": 21,
+      "image": "/images/men-6.jpg",
+      "description": "A versatile Oxford shirt for workdays and weekends.",
+      "material": "Oxford Cotton",
+      "fit": "Regular Fit",
+      "colors": [
+        "White",
+        "Sky Blue",
+        "Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash. Warm iron if needed.",
+      "rating": 4.6,
+      "reviews": 93,
+      "stock": 12,
+      "sku": "ELV-MEN-006",
+      "isNew": true,
+      "features": [
+        "Button-down collar",
+        "Chest pocket",
+        "Soft cotton"
+      ],
+      "productid": "R9r9Rv1hx-A",
+      "qty": 1
+    },
+    {
+      "id": "s_gQRsU8SZM",
+      "name": "Classic Linen Blouse",
+      "slug": "classic-linen-blouse",
+      "category": "women",
+      "price": 2199,
+      "originalPrice": 2799,
+      "discount": 21,
+      "image": "/images/women-2.jpg",
+      "description": "A versatile linen blouse designed for effortless everyday styling.",
+      "material": "Premium Linen",
+      "fit": "Relaxed Fit",
+      "colors": [
+        "Cream",
+        "Butter Yellow",
+        "White"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Hand wash in cold water.",
+      "rating": 4.7,
+      "reviews": 92,
+      "stock": 19,
+      "sku": "ELV-WOM-002",
+      "isNew": true,
+      "features": [
+        "Breathable fabric",
+        "Button-front design",
+        "Minimal detailing"
+      ],
+      "productid": "12",
+      "qty": 1
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "FMo7sBRJhDU",
+      "name": "Premium Polo T-Shirt",
+      "slug": "premium-polo-tshirt",
+      "category": "men",
+      "price": 1899,
+      "originalPrice": 2399,
+      "discount": 21,
+      "image": "/images/men-4.jpg",
+      "description": "A polished polo shirt for smart casual occasions.",
+      "material": "Cotton Pique",
+      "fit": "Regular Fit",
+      "colors": [
+        "Olive",
+        "Cream",
+        "Forest Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash cold.",
+      "rating": 4.5,
+      "reviews": 65,
+      "stock": 20,
+      "sku": "ELV-MEN-004",
+      "isNew": true,
+      "features": [
+        "Classic collar",
+        "Two-button placket",
+        "Breathable texture"
+      ],
+      "productid": "4"
+    },
+    {
+      "id": "R9r9Rv1hx-A",
+      "name": "Oxford Casual Shirt",
+      "slug": "oxford-casual-shirt",
+      "category": "men",
+      "price": 2299,
+      "originalPrice": 2899,
+      "discount": 21,
+      "image": "/images/men-6.jpg",
+      "description": "A versatile Oxford shirt for workdays and weekends.",
+      "material": "Oxford Cotton",
+      "fit": "Regular Fit",
+      "colors": [
+        "White",
+        "Sky Blue",
+        "Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash. Warm iron if needed.",
+      "rating": 4.6,
+      "reviews": 93,
+      "stock": 12,
+      "sku": "ELV-MEN-006",
+      "isNew": true,
+      "features": [
+        "Button-down collar",
+        "Chest pocket",
+        "Soft cotton"
+      ],
+      "productid": "6"
+    },
+    {
+      "id": "cgvJXwouZxU",
+      "name": "Wide Leg Trousers",
+      "slug": "wide-leg-trousers",
+      "category": "women",
+      "price": 2899,
+      "originalPrice": 3599,
+      "discount": 19,
+      "image": "/images/women-3.jpg",
+      "description": "Elegant wide-leg trousers that combine comfort with modern tailoring.",
+      "material": "Viscose Blend",
+      "fit": "Wide Leg",
+      "colors": [
+        "Beige",
+        "Black",
+        "Olive"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "care": "Gentle machine wash.",
+      "rating": 4.6,
+      "reviews": 77,
+      "stock": 13,
+      "sku": "ELV-WOM-003",
+      "isNew": false,
+      "features": [
+        "High-waist design",
+        "Flowy fabric",
+        "Side pockets"
+      ],
+      "productid": "13"
+    },
+    {
+      "id": "gL9sPV__51w",
+      "name": "Tailored Formal Trousers",
+      "slug": "tailored-formal-trousers",
+      "category": "men",
+      "price": 3499,
+      "originalPrice": 4299,
+      "discount": 19,
+      "image": "/images/men-10.jpg",
+      "description": "Tailored trousers that bring understated sophistication to formal looks.",
+      "material": "Polyester Viscose Blend",
+      "fit": "Slim Fit",
+      "colors": [
+        "Black",
+        "Beige",
+        "Navy"
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "care": "Dry clean recommended.",
+      "rating": 4.7,
+      "reviews": 83,
+      "stock": 11,
+      "sku": "ELV-MEN-010",
+      "isNew": true,
+      "features": [
+        "Flat-front design",
+        "Belt loops",
+        "Clean tailored finish"
+      ],
+      "productid": "10"
+    },
+    {
+      "id": "wYeSHu1xjb0",
+      "name": "Minimalist Overshirt",
+      "slug": "minimalist-overshirt",
+      "category": "men",
+      "price": 3199,
+      "originalPrice": 3999,
+      "discount": 20,
+      "image": "/images/men-8.jpg",
+      "description": "A versatile layering piece with a modern minimalist look.",
+      "material": "Cotton Twill",
+      "fit": "Oversized Fit",
+      "colors": [
+        "Olive",
+        "Sand",
+        "Charcoal"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "care": "Machine wash cold.",
+      "rating": 4.8,
+      "reviews": 57,
+      "stock": 9,
+      "sku": "ELV-MEN-008",
+      "isNew": true,
+      "features": [
+        "Layer-friendly design",
+        "Front buttons",
+        "Utility pockets"
+      ],
+      "productid": "8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
